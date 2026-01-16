@@ -1,0 +1,1 @@
+function saveProgress(d){localStorage.setItem('p',JSON.stringify(d))}function loadProgress(){return JSON.parse(localStorage.getItem('p'))}

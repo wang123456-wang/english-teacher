@@ -1,0 +1,1 @@
+let currentSentence='Hello';let chat=document.getElementById('chat');function say(t){chat.innerHTML+=`<div class='teacher'>${t}</div>`}say('Hello! ▶️ Hello');function send(){let i=document.getElementById('text');chat.innerHTML+=`<div class='user'>${i.value}</div>`;i.value=''}

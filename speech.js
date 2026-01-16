@@ -1,0 +1,1 @@
+function speak(t){let u=new SpeechSynthesisUtterance(t);u.lang='en-US';speechSynthesis.speak(u);}

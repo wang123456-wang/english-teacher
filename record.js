@@ -1,0 +1,1 @@
+let r,ch=[],url;async function startRecord(){ch=[];const s=await navigator.mediaDevices.getUserMedia({audio:true});r=new MediaRecorder(s);r.ondataavailable=e=>ch.push(e.data);r.onstop=()=>{url=URL.createObjectURL(new Blob(ch))};r.start()}function stopRecord(){r&&r.stop()}function playRecord(){if(url)new Audio(url).play()}
